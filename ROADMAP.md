@@ -79,6 +79,7 @@ As of December 31, 2026:
 | --- | --- |
 | The three repositories | Created, with starting files |
 | Rules for 0.1 | Open as a [draft](https://github.com/opensoft/openPlanner-spec/pull/1), not ratified |
+| License | Apache 2.0 (*decided*). A draft pull request adds it to each repository |
 | Code | Not started |
 
 ## 0.2: plan and approve
@@ -207,8 +208,7 @@ that really hold, and work that isn't only coding. A proper comparison is still 
 
 ## Not decided yet
 
-1. **Which license?** Proposed: Apache 2.0.
-2. **Who owns the plan format?** Proposed: openPlanner, so that it stays independent.
-3. **Can Hermes give an export that keeps the running state?** That would make 0.1 more reliable. It means
+1. **Who owns the plan format?** Proposed: openPlanner, so that it stays independent.
+2. **Can Hermes give an export that keeps the running state?** That would make 0.1 more reliable. It means
    asking the Hermes project.
-4. **How can another program read Claude Code's tasks?** To check in its official documentation before 0.4.
+3. **How can another program read Claude Code's tasks?** To check in its official documentation before 0.4.
