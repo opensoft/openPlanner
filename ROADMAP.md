@@ -21,6 +21,8 @@ its own rules in [openPlanner-spec](https://github.com/opensoft/openPlanner-spec
 - **Work is a mission or a responsibility** (*decided*). A mission gets something done. A responsibility
   keeps something true.
 - **It runs on its own** (*decided*). No larger product is needed.
+- **It owns its plan format** (*decided*): how a mission, its plan and its tasks are written down. Other
+  products may use that format, and openPlanner publishes its versions.
 
 | | Responsibility | Mission |
 | --- | --- | --- |
@@ -208,7 +210,6 @@ that really hold, and work that isn't only coding. A proper comparison is still 
 
 ## Not decided yet
 
-1. **Who owns the plan format?** Proposed: openPlanner, so that it stays independent.
-2. **Can Hermes give an export that keeps the running state?** That would make 0.1 more reliable. It means
+1. **Can Hermes give an export that keeps the running state?** That would make 0.1 more reliable. It means
    asking the Hermes project.
-3. **How can another program read Claude Code's tasks?** To check in its official documentation before 0.4.
+2. **How can another program read Claude Code's tasks?** To check in its official documentation before 0.4.
