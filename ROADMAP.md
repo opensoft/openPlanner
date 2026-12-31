@@ -87,7 +87,8 @@ This is where AI starts to do the planning.
 
 - You describe what you want in your own words. Your agents draft the mission, its plan and its tasks.
 - openPlanner checks the plan and shows you what will happen, what it may cost and what is risky.
-- You approve it, or you set a policy in advance for routine work.
+- You approve it, or you set a policy in advance for routine work. You may approve a plan that your own agents
+  drafted (*decided*). An agent never approves its own plan.
 - Small changes inside your limits go through. A change to the goal, the limits or anything risky comes
   back to you.
 - A result counts as accepted only when you, or your policy, accept it.
@@ -206,9 +207,8 @@ that really hold, and work that isn't only coding. A proper comparison is still 
 
 ## Not decided yet
 
-1. **May you approve a plan that your own agents drafted?** Proposed: yes. An agent never approves its own plan.
-2. **Which license?** Proposed: Apache 2.0.
-3. **Who owns the plan format?** Proposed: openPlanner, so that it stays independent.
-4. **Can Hermes give an export that keeps the running state?** That would make 0.1 more reliable. It means
+1. **Which license?** Proposed: Apache 2.0.
+2. **Who owns the plan format?** Proposed: openPlanner, so that it stays independent.
+3. **Can Hermes give an export that keeps the running state?** That would make 0.1 more reliable. It means
    asking the Hermes project.
-5. **How can another program read Claude Code's tasks?** To check in its official documentation before 0.4.
+4. **How can another program read Claude Code's tasks?** To check in its official documentation before 0.4.
