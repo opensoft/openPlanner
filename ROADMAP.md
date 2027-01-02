@@ -60,7 +60,7 @@ can't approve its own plan or raise its own limits.
 | Version | It can | Finished when |
 | --- | --- | --- |
 | **0.1 Watch** | Show the tasks of one Hermes Agent board as missions. It changes nothing | The views match a real board for a week, also after a lost connection |
-| **0.2 Plan and approve** | Have your agents draft a plan, push its tasks and hold them until you approve. Open documents in openDox for review | A request becomes a finished mission, and nothing starts before the approval |
+| **0.2 Plan and approve** | Have your agents draft a plan, push its tasks and hold them until the plan is approved. Open documents in openDox for review | A request becomes a finished mission, and nothing starts before the approval |
 | **0.3 Keep things true** | Let responsibilities start missions, by date or event | One responsibility runs for two weeks with no forgotten or doubled mission |
 | **0.4 Second system** | Use Claude Code with the same views | The same mission runs on either system, and the views don't change |
 | **0.5 Choose and share** | Compare several plans, use templates and ask other people to do tasks | Two plans are compared and one is chosen, and another person does a task in it |
@@ -92,9 +92,25 @@ This is where AI starts to do the planning.
 - openPlanner checks the plan and shows you what will happen, what it may cost and what is risky.
 - You approve it, or you set a policy in advance for routine work. You may approve a plan that your own agents
   drafted (*decided*). An agent never approves its own plan.
+- You may also let a separate agent approve plans, as described below (*decided*).
 - Small changes inside your limits go through. A change to the goal, the limits or anything risky comes
   back to you.
 - A result counts as accepted only when you, or your policy, accept it.
+
+**When a separate agent approves** (*decided*):
+
+The agent can run in the system that you picked, or come from outside through a connector.
+
+1. **You name it in advance.** You set the kinds of plan, the spending limit and an end date.
+2. **It is truly separate.** It didn't write or change the plan. The agent that did can't start it, instruct
+   it or use its sign-in. A second copy of the same agent doesn't count.
+3. **It approves one exact version.** openPlanner records who approved it and under which permission.
+4. **It can't widen its own permission or name another approver.** Anything outside its limits comes to
+   you.
+5. **No answer means no approval.**
+
+Two agents under one account could pose as each other. Until a connector can prove which agent
+answered, its answer is only advice, and the approval stays with you or your policy.
 
 **When both sides change the same task:**
 
